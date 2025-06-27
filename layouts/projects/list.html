@@ -1,20 +1,6 @@
 {{- define "main" -}}
     {{ partial "nav.html" (dict "nav_white" 1) }}
 
-    <div class="row justify-content-center page-section pb-1">
-            <div class="container-fluid text-center px-0 pt-3">
-                <div class="position-relative d-inline-block pt-4">
-                    <img src="{{ absURL "projects-assets/via/section-image.jpg" }}" alt="VIA Section Image" 
-                         class="img-fluid mb-4" style="width: 100%; max-width: 900px; height: auto;">
-                        <a type="button" class="register-btn btn btn-secondary text-primary text-uppercase text-center text-nowrap fw-bold px-3 p-3 border-0 rounded-3" 
-                        style="position: absolute; bottom: 30%; right: 15%; width: 40%; min-width: 180px; max-width: 320px; font-size: 1.25rem;"
-                            href="{{ absURL site.Params.viaRegistrationLink }}">
-                            Register Now
-                        </a>
-                </div>
-            </div>
-    </div>
-
     <section style="padding-top: 5rem" class="mb-2">
         <div class="container">
             <h2 class="text-center text-primary fw-lighter">Our <span class="fw-bold">projects</span>.</h2>
