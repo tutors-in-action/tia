@@ -4,7 +4,7 @@ title : Careers In Action
 subtitle : A podcast series with professionals who share perspectives on their respective careers.
 coverImage : projects-assets/cia/cover.jpg
 author : Nur Ariana Iman
-status : In progress
+status : Ongoing
 ---
 
 ## Introduction to Careers In Action (CIA)

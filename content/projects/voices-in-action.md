@@ -4,7 +4,7 @@ title : Voices In Action
 subtitle : A series of Communication, Creative and Critical Thinking workshops featuring different speakers.
 coverImage : projects-assets/via/cover.jpg
 author : Lew Yeow Yang
-status : In progress
+status : Completed
 ---
 
 ## Introduction to Voices In Action (VIA)
