@@ -17,30 +17,38 @@
     ]
   },
   {
-    "department": "Secretarial Department",
-    "icon": "guideline/guideline-icons/secretarial-department.svg",
+    "department": "Finance and Secretariat",
+    "icon": "guideline/guideline-icons/treasury-department.svg",
     "mission": [
-      "To contribute to the success of TIA by providing reliable and efficient administrative support."
+      "To contribute to the success of TIA by providing reliable and efficient administrative support.",
+      "To manage the financial resources of TIA, supporting TIA to achieve its mission and goals over the long term."
     ],
     "generalTask": [
       "Manage and organise administrative tasks.",
       "Prepare agendas, take minutes, and maintain records of meetings.",
       "Assist in organising events and activities for the organisation.",
-      "Handles recruitment applications."
-    ]
-  },
-  {
-    "department": "Treasury Department",
-    "icon": "guideline/guideline-icons/treasury-department.svg",
-    "mission": [
-      "To manage the financial resources of TIA, supporting TIA to achieve its mission and goals over the long term."
-    ],
-    "generalTask": [
+      "Handles recruitment applications.",
       "Manage financial matters of TIA.",
       "Maintain accurate records of income and expenses.",
       "Manage TIA's budget.",
       "Prepare financial reports and statements.",
       "Coordinate fundraising efforts and donation collection."
+    ]
+  },
+  {
+    "department": "Internal & External Affairs Officers",
+    "icon": "guideline/guideline-icons/outreach-department.svg",
+    "mission": [
+      "To support the operations of TIA's departments while upholding committee welfare.",
+      "To serve as an advisor for organisational projects."
+    ],
+    "generalTask": [
+      "Supervise and support departmental operations.",
+      "Manage TIA's communication platforms (Discord, Mastersheet, Google Drive).",
+      "Host organisational meetings.",
+      "Review monthly departmental meeting.",
+      "Act as advisor for side projects or events.",
+      "Draft and review official documentation."
     ]
   },
   {
