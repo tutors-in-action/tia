@@ -3,34 +3,34 @@
     "department": "Executive",
     "members": [
       {
-        "name": "Farah Hana Sophia",
-        "role": "Executive Director",
-        "avatar": "about/exco-sophia.png"
-      },
-      {
-        "name": "Alyqa",
+        "name": "Alyqa Binti Mohd Ghazali",
         "role": "Executive Director",
         "avatar": "about/exco-alyqa.jpg"
       },
       {
-        "name": "Jason Chong",
+        "name": "Farah Hana Sophia Binti Mohd Fauzi",
+        "role": "Executive Director",
+        "avatar": "about/exco-sophia.png"
+      },
+      {
+        "name": "Jason Chong Min Jun",
         "role": "Internal & External Affairs Officer",
         "avatar": "about/exco-jason.jpg"
       },
       {
-        "name": "Abigail Maya Surin",
+        "name": "Lee Zixuan",
         "role": "Internal & External Affairs Officer",
-        "avatar": "about/exco-abigail.jpg"
+        "avatar": "about/pr-zixuan.jpg"
       },
       {
-        "name": "Hsien Loong",
-        "role": "Head of Secretarial-Treasury",
+        "name": "Lim Hsien Loong",
+        "role": "Finance & Secretariat",
         "avatar": "about/exco-hsien-loong.jpg"
       },
       {
-        "name": "Wong Kai Qing",
-        "role": "Assistant of Secretarial-Treasury",
-        "avatar": "about/exco-kai-qing.jpg"
+        "name": "Teo Jia Sing",
+        "role": "Finance & Secretariat",
+        "avatar": "about/wops-jia-sing.jpg"
       }
     ]
   },
@@ -38,19 +38,19 @@
     "department": "Welfare-Operations",
     "members": [
       {
-        "name": "Teo Jia Sing",
+        "name": "Nur Ariana Iman Binti Mohd Farid",
         "role": "Director",
-        "avatar": "about/wops-jia-sing.jpg"
+        "avatar": "about/outreach-ariana.jpg"
       },
       {
-        "name": "Aqyf",
+        "name": "Lew Yeow Yang",
         "role": "Vice Director",
-        "avatar": "about/wops-aqyf.jpg"
+        "avatar": "about/outreach-yeow-yang.png"
       },
       {
-        "name": "Ainin Sofiyah",
+        "name": "Anjushree Ratna Kumar",
         "role": "Executive",
-        "avatar": "about/wops-sofiyah.jpg"
+        "avatar": "about/outreach-anjushree.jpg"
       },
       {
         "name": "Gan Kai Yi",
@@ -58,14 +58,14 @@
         "avatar": "about/wops-kai-yi.jpg"
       },
       {
-        "name": "Shree Pavana",
+        "name": "Siaw Jing En",
         "role": "Executive",
-        "avatar": "about/wops-pavana.jpg"
+        "avatar": "about/wops-siaw-jing-en.jpg"
       },
       {
-        "name": "Seah Wen Qi",
+        "name": "Varun Iraj A/L M. Rajendran",
         "role": "Executive",
-        "avatar": "about/wops-wen-qi.jpg"
+        "avatar": "about/wops-varun.jpg"
       }
     ]
   },
@@ -74,18 +74,23 @@
     "members": [
       {
         "name": "Lee Xin Yue",
-        "role": " Director",
+        "role": "Director",
         "avatar": "about/pr-xin-yue.png"
       },
       {
-        "name": "Lee Zixuan",
+        "name": "Hannah Wong Xiao Xin",
         "role": "Vice Director",
-        "avatar": "about/pr-zixuan.jpg"
+        "avatar": "about/pr-hannah-wong.jpg"
       },
       {
-        "name": "Priscilla Tang",
-        "role": "Vice Director",
-        "avatar": "about/pr-priscilla.jpg"
+        "name": "Edwin Cheah Kwan Yan",
+        "role": "Executive",
+        "avatar": "about/pr-edwin.jpg"
+      },
+      {
+        "name": "Khoo Cui Huan",
+        "role": "Executive",
+        "avatar": "about/pr-khoo.png"
       },
       {
         "name": "Lee Le Si",
@@ -93,79 +98,19 @@
         "avatar": "about/pr-le-si.jpg"
       },
       {
-        "name": "Hannah Wong Xiao Xin",
+        "name": "Nur Farzana Hazirah Binti Mohd Fazilah",
         "role": "Executive",
-        "avatar": "about/pr-hannah-wong.jpg"
+        "avatar": "about/resource-farzana.jpg"
       },
       {
-        "name": "Steven Yee",
+        "name": "Priscilla Tang Poh Yee",
         "role": "Executive",
-        "avatar": "about/pr-steven.jpg"
+        "avatar": "about/pr-priscilla.png"
       },
       {
-        "name": "Tan Qian Wen",
+        "name": "Zhang Yibo",
         "role": "Executive",
-        "avatar": "about/pr-qian-wen.jpg"
-      }
-    ]
-  },
-  {
-    "department": "Tech",
-    "members": [
-      {
-        "name": "Chok Weng Hang",
-        "role": "Director",
-        "avatar": "about/tech-chok.png"
-      },
-      {
-        "name": "Tang Ying Jia",
-        "role": "Vice Director",
-        "avatar": "about/tech-ying-jia.jpg"
-      },
-      {
-        "name": "Charlotte Loke",
-        "role": "Executive",
-        "avatar": "about/tech-charlotte.jpg"
-      },
-      {
-        "name": "Chuah Jia Herng",
-        "role": "Executive",
-        "avatar": "about/tech-jia-herng.jpg"
-      },
-      {
-        "name": "Sharifah Zamarissa",
-        "role": "Executive",
-        "avatar": "about/tech-sharifah.jpg"
-      }
-    ]
-  },
-  {
-    "department": "Outreach",
-    "members": [
-      {
-        "name": "Nur Ariana Iman",
-        "role": "Director",
-        "avatar": "about/outreach-ariana.jpg"
-      },
-      {
-        "name": "Anjushree Ratna Kumar",
-        "role": "Vice Director",
-        "avatar": "about/outreach-anjushree.jpg"
-      },
-      {
-        "name": "Ishika Chakraborty",
-        "role": "Executive",
-        "avatar": "about/outreach-ishika.jpg"
-      },
-      {
-        "name": "Serene Inulia Kong Kwai Yan",
-        "role": "Executive",
-        "avatar": "about/outreach-serene.jpg"
-      },
-      {
-        "name": "Lew Yeow Yang",
-        "role": "Executive",
-        "avatar": "about/outreach-yeow-yang.png"
+        "avatar": "about/pr-zhang-yibo.jpg"
       }
     ]
   },
@@ -173,29 +118,89 @@
     "department": "Resource",
     "members": [
       {
-        "name": "Vivashdheeran Kalatharan",
+        "name": "Muhammad Arsyad Bin Mohd Sultan",
         "role": "Director",
-        "avatar": "about/resource-vivashdheeran.jpg"
+        "avatar": "about/resource-arsyad.jpg"
       },
       {
-        "name": "Muhammad Faiq Fathullah",
+        "name": "Ainin Sofiyah Binti Ahmad Azam",
         "role": "Vice Director",
-        "avatar": "about/resource-faiq.jpg"
+        "avatar": "about/wops-sofiyah.jpg"
       },
       {
-        "name": "Hannah Ong Yong Xuan",
+        "name": "Asha Elizabeth Bergin",
         "role": "Executive",
-        "avatar": "about/resource-hannah-ong.jpg"
+        "avatar": "about/resource-asha.png"
       },
       {
-        "name": "Isaac Goh Khai Zhuan",
+        "name": "Chok Weng Hang",
         "role": "Executive",
-        "avatar": "about/resource-isaac-goh.jpg"
+        "avatar": "about/tech-chok.png"
       },
       {
-        "name": "Nur Farzana Hazirah",
+        "name": "Seah Jia Cheng",
         "role": "Executive",
-        "avatar": "about/resource-farzana.jpg"
+        "avatar": "about/resource-jia-cheng.png"
+      },
+      {
+        "name": "Teh Jaelyn",
+        "role": "Executive",
+        "avatar": "about/resource-jaelyn.jpg"
+      }
+    ]
+  },
+  {
+    "department": "Tech",
+    "members": [
+      {
+        "name": "Chan Dun Li",
+        "role": "Vice Director",
+        "avatar": "about/tech-dunli.jpg"
+      },
+      {
+        "name": "Chuah Jia Herng",
+        "role": "Executive",
+        "avatar": "about/tech-jia-herng.jpg"
+      },
+      {
+        "name": "Lovenia Law Cia Shin",
+        "role": "Executive",
+        "avatar": "about/tech-lovenia.jpg"
+      }
+    ]
+  },
+  {
+    "department": "Outreach",
+    "members": [
+      {
+        "name": "Seah Wen Qi",
+        "role": "Director",
+        "avatar": "about/wops-wen-qi.jpg"
+      },
+      {
+        "name": "Abigail Maya Surin",
+        "role": "Vice Director",
+        "avatar": "about/exco-abigail.jpg"
+      },
+      {
+        "name": "Chen Wee Zi",
+        "role": "Executive",
+        "avatar": "about/outreach-wee-zi.jpg"
+      },
+      {
+        "name": "Denson Chan Yew Shin",
+        "role": "Executive",
+        "avatar": "about/outreach-denson.jpg"
+      },
+      {
+        "name": "Ishika Chakraborty",
+        "role": "Executive",
+        "avatar": "about/outreach-ishika.jpg"
+      },
+      {
+        "name": "Shreya Ashna",
+        "role": "Executive",
+        "avatar": "about/outreach-shreya.jpg"
       }
     ]
   }
