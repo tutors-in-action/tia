@@ -44,3 +44,21 @@ Sunway TES Centre for Accountancy Excellence is the leading professional account
 With 9 retail developments under its belt, Sunway Malls is a key group amongst Malaysia’s largest mall owner-operator. The entirety of established malls and pipeline projects currently stand at 8.2 million square feet of net lettable area. The malls are strategically located in key urban markets to serve the surrounding community. Sunway Malls is one of 13 divisions under Sunway Group.
 
 *Extracted from: [Sunway Malls Website](https://www.sunwaymalls.com/about-us)*
+
+## Impact
+
+Voices In Action was designed as a transformative initiative to enhance communication skills among post-SPM students from diverse backgrounds. The programme aimed to equip participants with the ability to express themselves confidently, accurately, and persuasively — essential traits for both personal growth and future career success.
+
+Participants were engaged through a mix of interactive sessions, talks, group discussions, and presentations. Each element was carefully curated to encourage real-time practice, self-reflection, and constructive feedback. Participants left the session with greater confidence, practical tools, and new connections. By blending structured learning with engaging interaction, the event created a safe space for students to grow, express, and lead.
+
+- 80% of participants agreed that content was easy to understand and follow 
+- 80% of participants feel confident about applying what they learned 
+- 90% of participants found the content directly relevant to their personal or professional goals
+- 100% of participants agreed the content aligned with expectations set at the beginning 
+
+## Gallery
+
+![]({{< absURL "projects-assets/via/gallery1.png" >}})
+![]({{< absURL "projects-assets/via/gallery4.png" >}})
+![]({{< absURL "projects-assets/via/gallery2.png" >}})
+![]({{< absURL "projects-assets/via/gallery3.png" >}})

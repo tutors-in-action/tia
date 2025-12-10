@@ -4,7 +4,7 @@ title: TIA Outreach Programme
 subtitle: Our first ever outreach programme designed to provide academic support for underprivileged students.
 coverImage: projects-assets/outreach/cover.png
 author: Alyqa Binti Mohd Ghazali
-status: Ongoing
+status: Completed
 ---
 
 ## Introduction
