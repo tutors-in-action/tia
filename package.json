@@ -25,7 +25,7 @@
     "autoprefixer": "^10.4.17",
     "bootstrap": "^5.3.3",
     "countup.js": "^2.8.0",
-    "hugo-bin": "^0.119.0",
+    "hugo-bin": "^0.149.2",
     "jquery": "^3.7.1",
     "jquery.easing": "^1.4.1",
     "masonry-layout": "^4.2.2",
