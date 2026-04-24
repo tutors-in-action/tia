@@ -29,7 +29,7 @@
     "jquery": "^3.7.1",
     "jquery.easing": "^1.4.1",
     "masonry-layout": "^4.2.2",
-    "postcss": "^8.4.38",
+    "postcss": "^8.5.10",
     "postcss-cli": "^11.0.0"
   }
 }
